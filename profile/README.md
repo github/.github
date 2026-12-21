@@ -39,15 +39,4 @@ GitHub: https://github.com/Holuwadamilare-gif
 itch.io: https://holuwadamilarecomics.itch.io
 Where empires are forged in crystal fire.
 .github/
-├── profile/README.md          ← appears on your public profile
-├── README.md
-├── CODE_OF_CONDUCT.md         ← The Crystal Covenant
-├── CONTRIBUTING.md            ← Genesis / Synthesis / Kinetic workflow
-├── SECURITY.md                ← Sapphire Shield
-├── SUPPORT.md                 ← River District Help Desk
-└── .github/
-    ├── PULL_REQUEST_TEMPLATE.md
-    ├── FUNDING.yml
-    └── ISSUE_TEMPLATE/
-        ├── bug_report.md      ← Crystal Fracture
-        └── feature_request.md ← Genesis Spark
+
