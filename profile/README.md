@@ -1,4 +1,4 @@
-✦ HOLUWADAMILARE-GIF ✦
+Holuwadamilare-gif/.github
 The Crystal Archive of Living Worlds
 We do not publish repositories. We open portals.
 
