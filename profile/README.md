@@ -1,53 +1,53 @@
-## Hey, this is us 👋
+✦ HOLUWADAMILARE-GIF ✦
+The Crystal Archive of Living Worlds
+We do not publish repositories. We open portals.
 
-![An illustration showing a variety of differently themed Octocats. Monuments from different cities are indicated in the background like the Space Needle, Berlin Fernsehturm and Transamerica Pyramid.](https://user-images.githubusercontent.com/3369400/133268513-5bfe2f93-4402-42c9-a403-81c9e86934b6.jpeg)
+Beneath a burning sunset, an ancient dragon awakens above a city built between waterfalls, floating islands, and sapphire towers. Its blue crystal fire does not destroy — it awakens.
 
-Yes, we are building GitHub on GitHub. In fact, we’ve been doing this since **October 19th, 2007**. That's when we made our first commit. Since then we pushed **over 2.5 million commits**, opened **over 1 million issues**, submitted roughly **650k pull requests** across **4357 repositories** from over **50 countries**. 🤯 But that's just us. We are proud  to be part of the work of millions of developers, companies and robots across the solar system. 🪐 Yes, [Robots](https://github.com/readme/featured/nasa-ingenuity-helicopter)!
+That awakening is this organization.
 
-### 🍿 An interconnected community
+Holuwadamilare Comics forges rare worlds where comics, games, engines, and collectible empires share one heartbeat: Genesis → Synthesis → Kinetic.
 
-The open source community is the 💗 heart of GitHub and fundamental to how we build software today. See for yourself:
+Genesis — the raw spark, the first dragon, the never-used-before idea
+Synthesis — the crystal structure that gives the spark a world
+Kinetic — the fire in motion, shipped to players and collectors
+🐉 Featured Empire: dragon-city-nft
+1,000 dragons. One crystal city. Forged in blue crystal fire on TON.
 
-- [GitHub Sponsors](https://github.com/sponsors) helped support more than **5k** individuals and projects around the world 🌍
-- Open source projects on GitHub received a stunning **218 million** contributions 🚀 in the last year alone
-- **Every minute** a developer creates a new release 🏄 for a public project on GitHub
+Every dragon guards a district of the crystal empire, from Ember Hatchlings of the river streets to Crystal Fire Kings of the floating throne.
 
-Now that we are talking about the important things, ☝️ are you contributing to open source? Yes? Okay, you rock! 🎸 If not, we can help you get started! Open source software is made by people just like you. Learn more about [how to contribute](https://opensource.guide/).
+Enter the city. Claim your dragon. Rule the crystal sky.
 
-### 🦦 Contributing to the ecosystem
+Package	Supply	Rarity	Price
+The First Dragon	1	1/1 Genesis	10 TON
+Crystal Fire King	19	Mythic	5 TON
+Golden Sovereign	60	Legendary	2 TON
+Sapphire Guardian	120	Epic	1 TON
+Crystal Wing	300	Rare	0.5 TON
+Ember Hatchling	500	Common	0.1 TON
+🌌 Living Worlds
+Universe Sync: Infinity Nexus — flagship game IP, the Genesis Pulse
+Dragon City NFT — 1,000-item TON crystal empire
+DIDACTIC-ENGINE — JavaScript/TypeScript + Python learning engine
+Holuwadamilare Comics — stories, collectibles, and rare editions
+🔮 The Crystal Covenant
+Every contributor enters as a guardian, not a guest.
+We protect originality. We credit creators. We ship with fire and finish with crystal.
 
-We contribute to the tools 🔧 we rely on to build and run GitHub, while also maintaining 🧙‍♂️ our own open source projects like:
-
-- [GitHub CLI](https://github.com/cli/cli) - A command line tool for GitHub
-- [GitHub Desktop](https://github.com/desktop/desktop) - A visual approach to using Git with GitHub
-- [Git Large File Storage](https://github.com/git-lfs/git-lfs) - A Git extension for versioning large files
-- [Primer](https://github.com/primer/css) - The GitHub design system
-
-### 👓 Appendix
-
-See what's next on our [public roadmap](https://github.com/github/roadmap) ✨ and [let us know](https://github.com/github/feedback) if you have any suggestions. 🙇‍♂️ Oh, and by the way, we are always hiring talented, passionate people to [join our team](https://github.com/about/careers). 🙌
-
-<details> 
-	<summary>"Tell me more, I can't get enough!"</summary>
-	<br>
-	<ul>
-	<li>GitHub is built using mighty 🔨 open source technologies like <a href="https://github.com/rails">Ruby on Rails</a>, <a href="https://github.com/golang">Go</a>, <a href="https://github.com/primer">Primer</a>, <a href="https://github.com/reactjs">React</a> and <a href="https://github.com/apache/kafka">Kafka</a> among others.</li>
-		<li>The three open source projects GitHub members have most contributed 👩‍💻 to are:
-			<ul>
-				<li><a href="https://github.com/microsoft/vscode">Visual Studio Code</a></li>
-				<li><a href="https://github.com/rails/rails">Ruby on Rails</a></li>
-				<li><a href="https://github.com/Homebrew">Homebrew</a></li>
-			</ul>
-		</li>
-		<li>By the way, our <a href="https://github.com/github/docs">documentation</a> 🤓 is also open sourced.</li>
-	</ul>
-</details>
-
----
-
-<sub>🤫 Psst! You can create your own [organization README](https://docs.github.com/en/organizations/collaborating-with-groups-in-organizations/customizing-your-organizations-profile).</sub>
-
-<!--
-Made with 🖤
-🙇‍♂️🎤⬇️
--->
+📡 Signals
+GitHub: https://github.com/Holuwadamilare-gif
+itch.io: https://holuwadamilarecomics.itch.io
+Where empires are forged in crystal fire.
+.github/
+├── profile/README.md          ← appears on your public profile
+├── README.md
+├── CODE_OF_CONDUCT.md         ← The Crystal Covenant
+├── CONTRIBUTING.md            ← Genesis / Synthesis / Kinetic workflow
+├── SECURITY.md                ← Sapphire Shield
+├── SUPPORT.md                 ← River District Help Desk
+└── .github/
+    ├── PULL_REQUEST_TEMPLATE.md
+    ├── FUNDING.yml
+    └── ISSUE_TEMPLATE/
+        ├── bug_report.md      ← Crystal Fracture
+        └── feature_request.md ← Genesis Spark
